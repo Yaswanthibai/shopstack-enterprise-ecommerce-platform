@@ -1,0 +1,201 @@
+# Milestone 1 - Week 1 Documentation
+
+# ShopStack: Enterprise Multi-Vendor E-Commerce Platform
+
+## Infosys Springboard Virtual Internship
+
+---
+
+# Objective
+
+The objective of Milestone 1 - Week 1 was to set up the complete development environment and establish the basic architecture for the ShopStack Enterprise Multi-Vendor E-Commerce Platform.
+
+---
+
+# Tasks Completed
+
+## 1. Frontend Setup
+
+### Technologies Used
+- React.js
+- JavaScript
+- Node.js
+- npm
+
+### Steps Performed
+- Installed and verified Node.js and npm.
+- Created a React application using Create React App.
+- Removed unnecessary default React files.
+- Configured the basic frontend project structure.
+- Successfully ran the frontend application.
+
+### Frontend Project Structure
+
+```text
+frontend/
+├── public/
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+├── package.json
+└── package-lock.json
+```
+
+---
+
+## 2. Backend Setup
+
+### Technologies Used
+- Java
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- Hibernate
+
+### Dependencies Added
+- Spring Web
+- Spring Data JPA
+- Spring Security
+- PostgreSQL Driver
+- Lombok
+- Spring Boot DevTools
+- Validation
+- OAuth2 Client
+- WebSocket
+- Spring Boot Actuator
+
+### Steps Performed
+- Generated Spring Boot project using Spring Initializr.
+- Imported project into IntelliJ IDEA.
+- Created backend package structure.
+- Configured Maven dependencies.
+- Successfully ran Spring Boot application.
+
+### Backend Package Structure
+
+```text
+backend/
+└── src/main/java/com/shopstack/backend
+    ├── config
+    ├── controller
+    ├── dto
+    ├── entity
+    ├── exception
+    ├── repository
+    ├── security
+    ├── service
+    └── util
+```
+
+---
+
+## 3. Database Setup
+
+### Database Used
+- PostgreSQL
+- pgAdmin
+
+### Steps Performed
+- Installed PostgreSQL and pgAdmin.
+- Created test database:
+  shopstack_test
+- Configured PostgreSQL connection in Spring Boot.
+- Configured JPA and Hibernate.
+
+---
+
+## 4. Entity and Repository Testing
+
+### Test Entity Created
+- TestUser Entity
+
+### Test Repository Created
+- TestUserRepository
+
+### Test Controller Created
+- TestController
+
+### Result
+- Successfully connected Spring Boot with PostgreSQL.
+- Hibernate automatically generated the test_users table.
+
+---
+
+## 5. Application Testing
+
+### Frontend
+Successfully started on:
+
+```
+http://localhost:3000
+```
+
+### Backend
+Successfully started on:
+
+```
+http://localhost:8080
+```
+
+Output:
+
+```
+ShopStack Backend Running 🚀
+```
+
+---
+
+## 6. Version Control
+
+### Tools Used
+- Git
+- GitHub
+
+### Tasks Performed
+- Initialized local Git repository.
+- Created GitHub repository structure.
+- Prepared project documentation.
+
+---
+
+# Technologies Used
+
+| Category | Technology |
+|----------|------------|
+| Frontend | React.js |
+| Backend | Spring Boot |
+| Language | Java |
+| Database | PostgreSQL |
+| ORM | Hibernate |
+| Security | Spring Security |
+| Build Tool | Maven |
+| Version Control | Git & GitHub |
+| IDE | IntelliJ IDEA |
+| Code Editor | VS Code |
+
+---
+
+# Outcome
+
+Successfully completed the setup and configuration of the ShopStack Enterprise Multi-Vendor E-Commerce Platform development environment. The frontend, backend, and database components are fully integrated and ready for further development.
+
+---
+
+# Milestone Status
+
+✅ React Frontend Setup Completed  
+✅ Spring Boot Backend Setup Completed  
+✅ PostgreSQL Setup Completed  
+✅ JPA/Hibernate Setup Completed  
+✅ Spring Security Setup Completed  
+✅ Entity & Repository Testing Completed  
+✅ Git Repository Initialization Completed
+
+---
+
+Prepared By:
+**Yaswanthi Bai**
+
+Infosys Springboard Virtual Internship
